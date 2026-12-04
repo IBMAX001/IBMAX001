@@ -1,3 +1,5 @@
+## Hi there 👋
+
 # 💫 About Me:
 As a B.Sc.(Ed.) Health Education graduate building a career at the intersection of technology, healthcare, AI, cloud computing, and DevOps. I’m passionate about using modern technology to solve real-world problems and improve how people, organizations, and systems operate. 
 
