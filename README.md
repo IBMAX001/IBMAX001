@@ -1,5 +1,13 @@
 # 💫 About Me:
-i am currently working on my userhub project<br>
+As a B.Sc.(Ed.) Health Education graduate building a career at the intersection of technology, healthcare, AI, cloud computing, and DevOps. I’m passionate about using modern technology to solve real-world problems and improve how people, organizations, and systems operate. 
+
+
+
+My technical journey is focused on DevOps, Azure, AI, Automation and Networking, supported by several personal projects and Cerifications. My background in Health Promotion gives me a unique perspective on healthcare and how technology can create smarter, more accessible, and impactful sustainable solutions to attain optimal health.
+
+
+
+I’m currently seeking opportunities to grow into DevOps and Cloud Engineering, while continuously building practical skills and real-world projects.
 
 
 ## 🌐 Socials:
