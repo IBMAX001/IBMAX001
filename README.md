@@ -1,16 +1,11 @@
 ## Hi there 👋
 
 # 💫 About Me:
-As a B.Sc.(Ed.) Health Education graduate building a career at the intersection of technology, healthcare, AI, cloud computing, and DevOps. I’m passionate about using modern technology to solve real-world problems and improve how people, organizations, and systems operate. 
-
-
-
-My technical journey is focused on DevOps, Azure, AI, Automation and Networking, supported by several personal projects and Cerifications. My background in Health Promotion gives me a unique perspective on healthcare and how technology can create smarter, more accessible, and impactful sustainable solutions to attain optimal health.
-
-
-
-I’m currently seeking opportunities to grow into DevOps and Cloud Engineering, while continuously building practical skills and real-world projects.
-
+Entry-level Cloud Administrator with affinity to Azure currently, good practical experience deploying and configuring various services on
+Azure, Knowledge of Azure infrastructure administration, identity and access management, cloud networking, storage, security,
+governance, and cost management. Familiar with Linux administration, Azure CLI, Bash scripting, and infrastructure troubleshooting. Holds
+Microsoft Azure Administrator Associate (AZ-104), Azure Fundamentals (AZ-900), and Azure AI Fundamentals (AI-900) certifications.
+Seeking a junior cloud administration, cloud support, or graduate trainee opportunity.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ibeloprecious) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ibeloprecious2018@gmail.com) 
